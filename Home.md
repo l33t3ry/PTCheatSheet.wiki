@@ -10,13 +10,17 @@
 
 ***
 
-##### Fast results with version:
+##### Fast results with version
 
 `nmap -sV --max-retries 1 --min-rate 5000 target -p-`
 
-##### Fast results with version and run default vuln scripts:
+##### Fast results with version and run default vuln scripts
 
 `nmap -sV -sC --max-retries 1 --min-rate 5000 target -p-`
+
+##### Check for vulnerable services with Nmap related scripts
+
+`nmap --script vuln target -p445`
 
 #### * Directory Traversal
 
@@ -62,7 +66,7 @@
 
 1. `cadaver target `
 
-2.`put local_path_to_file eg . put /root/Desktop/shell.asp`
+2. `put local_path_to_file eg . put /root/Desktop/shell.asp`
 
 3. `if .asp is not allowed to be uploaded, try .txt and then type cp shell.txt shell.asp OR cp shell.txt shell.asp;.txt`
 
