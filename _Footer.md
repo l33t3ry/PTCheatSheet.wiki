@@ -1,0 +1,1 @@
+Resources: https://scund00r.com/all/oscp/2018/02/25/passing-oscp.html & https://guif.re/
