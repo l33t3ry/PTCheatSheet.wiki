@@ -2,7 +2,7 @@
 
 ***
 
-## GENERAL
+## GENERAL/OSCP
 
 
 
@@ -149,7 +149,7 @@ nano/vi the file and copy paste in.
 
 `Ctrl-Z`
 
-**_In Kali_ **
+**_In Kali_**
 
 `stty raw -echo`
 
