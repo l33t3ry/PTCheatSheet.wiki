@@ -226,6 +226,7 @@ nano/vi the file and copy paste in.
 ### * Mail Servers
 ***
 ** Connecting to IMAPSSL server **
+
 `openssl s_client -connect target:993 -crlf`
 
 `LOGIN username password`
@@ -239,6 +240,8 @@ nano/vi the file and copy paste in.
 `FETCH 1 ALL`
 
 ** Connecting to POP3 server **
+
+`telnet target 110`
 
 `USER username`
 
