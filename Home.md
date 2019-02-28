@@ -227,15 +227,24 @@ nano/vi the file and copy paste in.
 ***
 ** Connecting to IMAPSSL server **
 `openssl s_client -connect target:993 -crlf`
+
 `LOGIN username password`
+
 `LIST "" *`
+
 `SELECT INBOX`
+
 `STATUS INBOX (MESSAGES)`
+
 `FETCH 1 ALL`
 
 ** Connecting to POP3 server **
+
 `USER username`
+
 `PASS password`
+
 `LIST`
+
 `RETR number`
 
