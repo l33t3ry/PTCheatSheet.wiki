@@ -151,25 +151,20 @@ nano/vi the file and copy paste in.
 
 **_Enter while in reverse shell_**
 
-`python -c 'import pty; pty.spawn("/bin/bash")'`
-
-`Ctrl-Z`
+`python -c 'import pty; pty.spawn("/bin/bash")'`    
+`Ctrl-Z`    
 
 **_In Kali_**
 
-`stty raw -echo`
-
-`fg`
+`stty raw -echo`    
+`fg`    
 
 **_In reverse shell_**
 
-`reset`
-
-`export SHELL=bash`
-
-`export TERM=xterm-256color`
-
-`stty rows <num> columns <cols>`
+`reset`    
+`export SHELL=bash`    
+`export TERM=xterm-256color`    
+`stty rows <num> columns <cols>`    
 
 #### * Reverse Shells
 ***
