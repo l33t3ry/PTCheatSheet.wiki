@@ -248,8 +248,14 @@ default usernames are sa , root
 
 ### * Password Cracking 
 ***
-
 `john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt`
+
+### * Escaping rbash shell    
+***
+`BASH_CMDS[a]=/bin/sh;a`     
+`/bin/bash`    
+`export PATH=$PATH:/bin/`    
+`export PATH=$PATH:/usr/bin`    
 
 ## Privilege Escalation
 ***
@@ -276,3 +282,5 @@ Show who have an account in the machine , normal user accounts normally :1000: a
 Try different default passswords such as the username itself , password , root , letmein example    
 `su tom`    
 `tom`     
+
+**Check
