@@ -3,6 +3,8 @@
 ***
 
 ## GENERAL/OSCP
+***
+
 
 
 
@@ -235,4 +237,16 @@ nano/vi the file and copy paste in.
 `PASS password`    
 `LIST`    
 `RETR number`    
+
+### * MS-SQL
+***
+
+**use mssqlclient.py located at /usr/share/doc/python-impacket/examples/mssqlclient.py**
+
+`python /usr/share/doc/python-impacket/examples/mssqlclient.py thinc.local/username:password@target -port port`
+
+`default usernames are sa , root`
+
+## Privilege Escalation
+***
 
