@@ -243,10 +243,22 @@ nano/vi the file and copy paste in.
 
 **use mssqlclient.py located at /usr/share/doc/python-impacket/examples/mssqlclient.py**
 
-`python /usr/share/doc/python-impacket/examples/mssqlclient.py thinc.local/username:password@target -port port`
-
-`default usernames are sa , root`
+`python /usr/share/doc/python-impacket/examples/mssqlclient.py thinc.local/username:password@target -port port`    
+`default usernames are sa , root`    
 
 ## Privilege Escalation
 ***
 
+**Check Kernel and OS vulnerabilities**
+
+##### In Windows Environment
+`systeminfo`
+`
+
+
+##### In Linux Environment
+`uname -a`    
+`cat /etc/issue`    
+`cat /etc/*-release`    
+`cat /etc/lsb-release # Debian based`    
+`cat /etc/redhat-release # Redhat based`     
