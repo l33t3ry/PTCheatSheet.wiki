@@ -259,13 +259,20 @@ default usernames are sa , root
 
 ##### In Linux Environment
 
-**Check Kernel and OS vulnerabilities**
+**Check Kernel and OS vulnerabilities**    
 `uname -a`    
 `cat /etc/issue`          
 `cat /etc/*-release`        
 
-**Check Sudo Privileges**
-`sudo -l`
-`sudo su -` if ALL is observed. change to root without any password 
-If not look out for file editors or nmap 
+**Check Sudo Privileges**    
+`sudo -l`    
+`sudo su -` if ALL is observed. change to root without any password    
+If not look out for what files!    
+https://fireshellsecurity.team/restricted-linux-shell-escaping-techniques/  
+
+**Check For Lazy Administration**
+Show who have an account in the machine , normal user accounts normally :1000: and above for unix   
+`cat /etc/passwd`    
+Try different default passswords such as the username itself , password , root , letmein    
+
 
