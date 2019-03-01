@@ -12,7 +12,7 @@
 
 ##### Fast results with version
 
-`nmap -sV --max-retries 1 --min-rate 5000 target -p-`
+`nmap -sV --min-rate 5000 target -p-`
 
 ##### Fast results with version and run default vuln scripts
 
@@ -22,7 +22,7 @@
 
 `nmap --script vuln target -p445`
 
-### * Directory Traversal
+### *Directory Traversal
 
 ***
 
