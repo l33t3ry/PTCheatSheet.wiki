@@ -243,22 +243,29 @@ nano/vi the file and copy paste in.
 
 **use mssqlclient.py located at /usr/share/doc/python-impacket/examples/mssqlclient.py**
 
-`python /usr/share/doc/python-impacket/examples/mssqlclient.py thinc.local/username:password@target -port port`       
-`default usernames are sa , root`    
+`python mssqlclient.py thinc.local/username:password@target -port port`       
+default usernames are sa , root    
+
+### * Password Cracking 
+***
+
+`john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt`
 
 ## Privilege Escalation
 ***
 
-**Check Kernel and OS vulnerabilities**
-
 ##### In Windows Environment
 `systeminfo`
-`
-
 
 ##### In Linux Environment
+
+**Check Kernel and OS vulnerabilities**
 `uname -a`    
-`cat /etc/issue`    
-`cat /etc/*-release`    
-`cat /etc/lsb-release # Debian based`    
-`cat /etc/redhat-release # Redhat based`     
+`cat /etc/issue`          
+`cat /etc/*-release`        
+
+**Check Sudo Privileges**
+`sudo -l`
+`sudo su -` if ALL is observed. change to root without any password 
+If not look out for file editors or nmap 
+
