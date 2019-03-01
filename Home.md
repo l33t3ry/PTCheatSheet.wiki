@@ -249,21 +249,19 @@ nano/vi the file and copy paste in.
 
 ### * Mail Servers
 ***
-** Connecting to IMAPSSL server **
 
-`openssl s_client -connect target:993 -crlf`
+**Connecting to IMAPSSL server**
 
+`openssl s_client -connect target:993 -crlf`    
 `LOGIN username password`
 
 `LIST "" *`
 
 `SELECT INBOX`
 
-`STATUS INBOX (MESSAGES)`
+`STATUS INBOX (MESSAGES)``FETCH 1 ALL`
 
-`FETCH 1 ALL`
-
-** Connecting to POP3 server **
+**Connecting to POP3 server**
 
 `telnet target 110`
 
