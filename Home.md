@@ -283,7 +283,7 @@ Try different default passswords such as the username itself , password , root ,
 `su tom`    
 `tom`     
 
-**Check Cronjob ( any weird scrips running? )**    
+**Check Cronjob ( any weird scripts running? )**    
 `crontab -l`    
 
 **Permissions for files**    
