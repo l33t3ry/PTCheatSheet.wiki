@@ -270,7 +270,7 @@ default usernames are sa , root
 If not look out for what files!    
 https://fireshellsecurity.team/restricted-linux-shell-escaping-techniques/  
 
-**Check For Lazy Administration**    
+**Check For Lazy Administration ( Every new account credentials you get , repeat this step ! )**    
 Show who have an account in the machine , normal user accounts normally :1000: and above for unix   
 `cat /etc/passwd`    
 Try different default passswords such as the username itself , password , root , letmein example    
