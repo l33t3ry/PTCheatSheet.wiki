@@ -1,1 +1,1 @@
-Resources: https://scund00r.com/all/oscp/2018/02/25/passing-oscp.html & https://guif.re/ & My own experience
+Resources: https://scund00r.com/all/oscp/2018/02/25/passing-oscp.html & https://guif.re/ & https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/ & My own experience
