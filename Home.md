@@ -338,3 +338,5 @@ if user can write into this file, just add user to sudoer list
 `cat /etc/httpd/conf/httpd.conf`     
 `cat /opt/lampp/etc/httpd.conf`     
 `ls -aRl /etc/ | awk '$1 ~ /^.*r.*/`    
+`Check for config.php files in webservices files as well`
+
