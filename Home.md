@@ -292,6 +292,7 @@ if you see a list of databases, you are system administrator!
 `systeminfo`
 
 ##### In Linux Environment
+**Always read/write files to /dev/shm because its in memory and not save to disk**
 
 **Check Kernel and OS vulnerabilities**    
 `uname -a`    
@@ -304,7 +305,7 @@ if you see a list of databases, you are system administrator!
 If not look out for what files!    
 https://fireshellsecurity.team/restricted-linux-shell-escaping-techniques/  
 
-**Check For Lazy Administration ( Every new account credentials you get , repeat this step ! )**    
+**Check For Lazy Administration**    
 Show who have an account in the machine , normal user accounts normally :1000: and above for unix   
 `cat /etc/passwd`    
 Try different default passswords such as the username itself , password , root , letmein example    
@@ -340,3 +341,5 @@ if user can write into this file, just add user to sudoer list
 `ls -aRl /etc/ | awk '$1 ~ /^.*r.*/`    
 `Check for config.php files in webservices files as well`
 
+**Finding SUID files**
+`find / -perm -u=s -type f 2>/dev/null`    
