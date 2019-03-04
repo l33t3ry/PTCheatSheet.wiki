@@ -326,3 +326,15 @@ if user can write into these files , just add root user and password by:
 
 if user can write into this file, just add user to sudoer list    
 `username ALL=(ALL) ALL`    
+
+**Check for config files**
+`cat /etc/syslog.conf`    
+`cat /etc/chttp.conf`     
+`cat /etc/lighttpd.conf`    
+`cat /etc/cups/cupsd.conf`    
+`cat /etc/inetd.conf`    
+`cat /etc/apache2/apache2.conf`    
+`cat /etc/my.conf`    
+`cat /etc/httpd/conf/httpd.conf`     
+`cat /opt/lampp/etc/httpd.conf`     
+`ls -aRl /etc/ | awk '$1 ~ /^.*r.*/`    
