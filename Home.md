@@ -291,8 +291,7 @@ if you see a list of databases, you are system administrator!
 ##### In Windows Environment
 `systeminfo`
 
-##### In Linux Environment
-**Always read/write files to /dev/shm because its in memory and not save to disk**
+##### In Linux Environment    
 
 **Check Kernel and OS vulnerabilities**    
 `uname -a`    
@@ -339,7 +338,15 @@ if user can write into this file, just add user to sudoer list
 `cat /etc/httpd/conf/httpd.conf`     
 `cat /opt/lampp/etc/httpd.conf`     
 `ls -aRl /etc/ | awk '$1 ~ /^.*r.*/`    
-`Check for config.php files in webservices files as well`
+`Check for config.php files in webservices files as well`    
 
-**Finding SUID files**
-`find / -perm -u=s -type f 2>/dev/null`    
+**Finding passwords in a file**     
+`grep -i pass [filename]`     
+
+**Finding SUID files**    
+`find / -perm -u=s -type f 2>/dev/null`   
+
+**Go to user home directory and lookout for any sensitive files**    
+**Go to /var/mail and lookout for any sensitive files**     
+**Always read/write files to /dev/shm because its in memory and not save to disk**
+
