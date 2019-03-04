@@ -327,7 +327,7 @@ if user can write into these files , just add root user and password by:
 if user can write into this file, just add user to sudoer list    
 `username ALL=(ALL) ALL`    
 
-**Check for config files**
+**Check for config files**    
 `cat /etc/syslog.conf`    
 `cat /etc/chttp.conf`     
 `cat /etc/lighttpd.conf`    
