@@ -56,6 +56,12 @@
 
 ***
 
+##### Wordpress scanner     
+`wpscan -url http://target/ -enumerate p`    
+
+##### Joomla scanner     
+`joomscan -u http://target/`    
+
 ##### Nikto Basic
 
 `nikto -h http://target`
