@@ -354,8 +354,8 @@ Process
 `rdesktop 10.2.2.86 -u test -p test123 -r disk:tmp=/root/Desktop/OSCP`    
 
 **Files that we can change bin path**    
-accesschk.exe /accepteula -uwcqv username * > report.txt    
-more report.txt
+`accesschk.exe /accepteula -uwcqv username * > report.txt`    
+`more report.txt`    
 
 **Check Permission for one of the services**    
 `accesschk-xp.exe /accepteula -ucqv <service_name>`
