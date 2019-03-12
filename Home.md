@@ -448,3 +448,16 @@ Look for vulnerable/privileged components such as: mysql, sudo, udev, python
 
 **Finding interesting file system**    
 `cat /etc/fstab`    
+
+### * Buffer Overflow
+
+***
+
+1. Use fuzzer.py to check where does the buffer overflow occurs. ( limit of the buffer. second last number that is printed ) 
+2. Replicate the crash, delete the filling of buffer code and add this line
+`buffer='A' * number`
+Run the replicatingcrash.py script to test if we can reproduce the crash
+3. Use pattern_create.rb to create a unique string so that we can identify where is the EIP in memory
+`/usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l number`
+4. Replace buffer with the unique string. and notice in immunity debugger the unique string
+5.
