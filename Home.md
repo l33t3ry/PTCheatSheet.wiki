@@ -380,6 +380,7 @@ Process
 `cat /etc/*-release`        
 
 **Check Sudo Privileges**    
+`sudo -V`    
 `sudo -l`    
 `sudo su -` if ALL is observed. change to root without any password    
 If not look out for what files!    
