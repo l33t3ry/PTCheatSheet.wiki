@@ -312,6 +312,12 @@ if you see a list of databases, you are system administrator!
 `export TERM=xterm`     
 `export SHELL=bash`    
 
+## Port forwarding 
+***
+`nano /etc/proxychains.conf`    
+`ssh -f -N -D 9050 username@10.1.1.1`    
+`proxychains command eg. proxychains firefox`    
+
 ## Privilege Escalation
 ***
 
