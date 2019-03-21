@@ -392,7 +392,6 @@ Process
 `sc stop <service_name>`    
 `sc start <service_name>`     
 
-
 ##### In Linux Environment    
 
 **Check Kernel and OS vulnerabilities**    
@@ -470,6 +469,9 @@ Look for vulnerable/privileged components such as: mysql, sudo, udev, python
 
 **Finding interesting file system**    
 `cat /etc/fstab`    
+
+**Adding user to passwd.dav file, which maybe you can mount later**
+`htpasswd -c passwd.dav test`
 
 ### * Buffer Overflow
 
