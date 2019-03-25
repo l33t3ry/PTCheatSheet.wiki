@@ -109,6 +109,10 @@
 
 `http://target/index.php?id=../../../../../etc/passwd%00`    
 
+### * Receive traffic coming to you         
+***
+`tcpdump -i interface`    
+
 ### * File Transfers    
 
 ***
