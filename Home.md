@@ -24,6 +24,10 @@
 
 `nmap --script vuln target -p445`
 
+##### Port knocking with Nmap    
+
+`for x in 7000 8000 9000; do nmap -Pn --host_timeout 201 --max-retries 0 -p $x 10.10.10.10; done`    
+
 ### * Directory Traversal
 
 ***
