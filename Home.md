@@ -138,7 +138,7 @@
 ### * SMBCLIENT ( use when connecting to smb share )    
 
 ***
-`smbclient -U user //1.1.1.1/share`
+`smbclient -U user //1.1.1.1/share`    
 `try no password`    
 
 ### * File Transfers    
