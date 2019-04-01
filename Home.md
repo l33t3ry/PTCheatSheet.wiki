@@ -132,6 +132,13 @@
 `Use of null character—> file.asp%00.jpg`    
 `Create a file with a forbidden extension —> file.asp:.jpg or file.asp::$data`    
 
+### * NFS       
+
+***
+`showmount -e 1.1.1.1`        
+`mkdir /tmp/test`    
+`mount -t nfs 1.1.1.1:/<results in showmount -e> /tmp/test`    
+
 ### * File Transfers    
 
 ***
