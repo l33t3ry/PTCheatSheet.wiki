@@ -2,7 +2,7 @@
 
 ***
 
-## GENERAL/OSCP
+## GENERAL
 ***
 
 
@@ -503,6 +503,7 @@ Look for vulnerable/privileged components such as: mysql, sudo, udev, python
 
 **Finding SUID files**    
 `find / -perm -u=s -type f 2>/dev/null`   
+`https://pentestlab.blog/2017/09/25/suid-executables/`    
 
 **Finding interesting file system**    
 `cat /etc/fstab`    
