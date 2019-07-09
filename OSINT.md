@@ -20,3 +20,8 @@ Linkedin Crawler:
 
 transparency toolkit
 https://github.com/TransparencyToolkit/LinkedInData
+
+Books:
+A spy's guide to thinking
+73 rules of spycraft
+structured analysis techniques for improved intelligence analysis
