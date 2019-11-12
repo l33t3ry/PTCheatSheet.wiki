@@ -158,7 +158,7 @@ aireplay-ng -0 1 -a <bssid> -c <client mac address> mon0 : deauth with 1 packet
 aircrack-ng -0 -w /usr/share/wordlist/rockyou.txt wpa.cap
 
 # Crackers
-
+## Aircrack
 aircrack-ng -0 -w /usr/share/wordlist/rockyou.txt wpa.cap
 
 cowpatty -r <wpa.cap> -f <wordlist> -2 -s <essid>
