@@ -160,7 +160,7 @@ aircrack-ng -0 -w /usr/share/wordlist/rockyou.txt wpa.cap
 # Crackers
 ## Aircrack
 
-aircrack-ng -0 -w /usr/share/wordlist/rockyou.txt wpa.cap
+aircrack-ng -0 -w /root/psk-crack-dictionary wpa.cap
 
 ## Cowpatty
 
@@ -187,7 +187,7 @@ pyrit -r wpa.cap -o wpastripped.cap strip
 
 pyrit -r wpastripped.cap -i
 
-pyrit -i password.lst import_passwords
+pyrit -i /root/psk-crack-dictionary/password.lst import_passwords
 
 pyrit eval
 
