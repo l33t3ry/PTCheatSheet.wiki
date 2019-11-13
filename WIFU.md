@@ -206,3 +206,14 @@ airdecap-ng -b <bssid> open-network.cap
 airdecap-ng -w aabbccddee wep.cap
 
 airdecap-ng -e wifu -p Password123 wpa.cap
+
+# Decrypt traffic in real time 
+
+airtun-ng -a <bssid> -w <key or password> mon0
+ifconfig at0 up
+wireshark
+
+# Create Fake AP with airbase-ng
+
+airbase-ng -c 3 -e wifu -z 4(wpa2 personal) -W 1 mon0
+
