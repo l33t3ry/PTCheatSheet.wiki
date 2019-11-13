@@ -199,3 +199,10 @@ pyrit batch
 
 pyrit -r wpastrip.cap attack_db
 
+# AIRDECAP
+
+airdecap-ng -b <bssid> open-network.cap
+
+airdecap-ng -w aabbccddee wep.cap
+
+airdecap-ng -e wifu -p Password123 wpa.cap
